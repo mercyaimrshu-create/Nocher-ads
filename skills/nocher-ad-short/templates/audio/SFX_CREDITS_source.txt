@@ -1,0 +1,18 @@
+Sound effects used in the NoOcher salon ad
+
+fs-447910-plop.ogg: CC0 1.0, https://freesound.org/people/Breviceps/sounds/447910/
+fs-571513-soft-notifications-bell-ding-d.ogg: CC0 1.0, https://freesound.org/people/LegitCheese/sounds/571513/
+fs-683096-woosh.ogg: CC0 1.0, https://freesound.org/people/florianreichelt/sounds/683096/
+fs-683101-quick-woosh.ogg: CC0 1.0, https://freesound.org/people/florianreichelt/sounds/683101/
+fs-685256-riser-sound-effect-short-wav.ogg: CC0 1.0, https://freesound.org/people/syntheffects/sounds/685256/
+fs527522.ogg: CC0 1.0, https://freesound.org/people/Narjara/sounds/527522/
+fs788933.ogg: CC0 1.0, https://freesound.org/people/Mediasaur/sounds/788933/
+fs867126.ogg: CC0 1.0, https://freesound.org/people/Diim_1/sounds/867126/
+kenney-interface-drop-002.ogg: CC0 1.0, https://kenney.nl/assets/interface-sounds
+kit-whoosh.ogg: CC0 1.0, https://freesound.org/people/qubodup/sounds/60013/
+phone-buzz.wav: CC0 1.0, https://kenney.nl/assets/sci-fi-sounds (buzz cut from this recording)
+fs456394-mouse-click.mp3: CC0 1.0, https://freesound.org/people/Webs206/sounds/456394/
+sword-chop.wav: Epidemic Sound, "Weapons, Sword, Chop Air 02", https://www.epidemicsound.com/sound-effects/tracks/f2128bc5-ea5a-481d-8df8-19fe9ffad2c1/ . Taken from a screen recording supplied by the user. NOT CC0. Licence must be cleared through an Epidemic Sound plan before publishing.
+fs-349504-triangle-open-04.ogg: CC0 1.0, https://freesound.org/people/cabled_mess/sounds/349504/
+Music, background.mp3: supplied by the user, source and licence NOT CONFIRMED. Clear it before publishing.
+water-soft.wav (peaks evened out): CC0 1.0, https://freesound.org/people/EpicWizard/sounds/316598/
